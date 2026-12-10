@@ -14,7 +14,7 @@ gson = "2.15.0"
 
 # Additional dependency versions
 splashscreen = "1.2.0"
-hilt = "2.60.1"
+hilt = "2.61"
 hiltNavigation = "1.4.0"
 camerax = "1.7.0"
 accompanist = "0.37.3"
