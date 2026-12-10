@@ -56,6 +56,9 @@ jobs:
         run: |
           echo "sdk.dir=$ANDROID_HOME" > local.properties
           echo "apiKey=dummy" >> local.properties
+          # CodeQL's Kotlin extractor supports Kotlin below 2.4.30; analyze with the newest supported
+          # version in this job only. The project itself stays on the version in libs.versions.toml.
+          sed -i 's/^kotlin = ".*"/kotlin = "2.4.21"/' gradle/libs.versions.toml
           chmod +x gradlew
           ./gradlew --no-daemon :app:assembleDebug
 
